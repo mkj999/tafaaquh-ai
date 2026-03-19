@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tafaqquh AI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="mark">TA</div>
+      <div class="titles">
+        <h1>Tafaqquh AI</h1>
+        <p>Quran-first answers with multilingual readiness</p>
+      </div>
+    </header>
+
+    <main class="chat-shell">
+      <div id="chat" class="chat-window">
+        <div class="bubble ai intro">
+          <div class="label">AI</div>
+          <p>Assalamu alaikum! Ask any question about faith, fiqh, or daily life. I’ll search the Quran (Arabic, English, Bangla) and optional local Q&amp;A first.</p>
+        </div>
+      </div>
+
+      <div id="loader" class="loader hidden">
+        <span class="spinner"></span>
+        <span>Searching Quran...</span>
+      </div>
+
+      <form id="chat-form" class="input-row" autocomplete="off">
+        <input id="user-input" type="text" placeholder="Ask in English, Bangla, Arabic, Urdu, Hindi, etc." aria-label="Your question">
+        <button type="submit">Send</button>
+      </form>
+
+      <div class="note">
+        Answers come directly from the Quran dataset plus optional <code>data/qa.json</code>. If nothing matches, you’ll see a friendly fallback. AI reasoning hook is ready for future OpenAI integration.
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
